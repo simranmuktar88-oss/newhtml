@@ -1,0 +1,53 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blue;
+}
+
+h1{
+    color:brown;
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2{
+    color: goldenrod;
+}
+
+h3{
+    color: white;
+}
+
+p{
+    color: black;
+    font-size: 18px;
+}
+
+a{
+    text-decoration: none;
+    color: beige;
+    background-color: brown;
+    margin-right: 10px;
+    padding: 10px 15px 10px 15px;
+    border-radius: 6px;
+}
+
+a:hover{
+    background-color: darkorchid;
+}
+
+hr{
+    border: 1px solid black;
+}
+
+
+.heading{
+    color: green;
+}
+
+.first para{
+    font-size: 20px;
+}
+
+.carousel-inner {
+    height: 70vh;
+}
